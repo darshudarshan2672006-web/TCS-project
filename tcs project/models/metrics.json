@@ -1,0 +1,62 @@
+{
+  "Bloom_Severity": {
+    "models_performance": {
+      "Decision Tree": {
+        "accuracy": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1_score": 1.0
+      },
+      "Random Forest": {
+        "accuracy": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1_score": 1.0
+      },
+      "Neural Network": {
+        "accuracy": 0.9951830443159922,
+        "precision": 0.9931050486981107,
+        "recall": 0.9929520527911814,
+        "f1_score": 0.9930184960821024
+      },
+      "Support Vector Machine": {
+        "accuracy": 0.9926140012845215,
+        "precision": 0.9928282355119027,
+        "recall": 0.9859583510368868,
+        "f1_score": 0.9893218533562385
+      }
+    },
+    "best_model": "Decision Tree",
+    "best_f1": 1.0
+  },
+  "Health_Risk": {
+    "models_performance": {
+      "Decision Tree": {
+        "accuracy": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1_score": 1.0
+      },
+      "Random Forest": {
+        "accuracy": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1_score": 1.0
+      },
+      "Neural Network": {
+        "accuracy": 0.9942196531791907,
+        "precision": 0.9890693500562997,
+        "recall": 0.9905313096714502,
+        "f1_score": 0.9897985183718397
+      },
+      "Support Vector Machine": {
+        "accuracy": 0.9890815671162492,
+        "precision": 0.9902902747154746,
+        "recall": 0.9709771189721582,
+        "f1_score": 0.980316465485957
+      }
+    },
+    "best_model": "Decision Tree",
+    "best_f1": 1.0
+  }
+}

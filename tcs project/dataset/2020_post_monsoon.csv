@@ -1,0 +1,606 @@
+Ganga States,Total Monitored Drains,"Status of Monitored Drain during Post-Monsoon Monitoring, 2020",Unnamed: 3,Unnamed: 4,Unnamed: 5,Unnamed: 6,Unnamed: 7,Unnamed: 8,Unnamed: 9,Unnamed: 10,Unnamed: 11,Unnamed: 12
+49.0,21.0,Total Flow (MLD),Total BOD Load (TPD),Tapped Drain,25.447094,82.50544,82.881727,Untapped,6.525,2.71,8.48,64.0
+49.0,25.0,141.13,0.91,9,25.447094,3.0,82.881727,Untapped,6.525,2.71,8.48,64.0
+49.0,154.0,2185.04,55.59,47,4.0,2.0,82.881727,Untapped,6.525,2.71,8.48,64.0
+49.0,19.0,609.48,9.09,Nil,7.0,82.50544,82.881727,Untapped,6.525,2.71,8.48,64.0
+49.0,6.0,2.89,0.63,1,4.0,82.50544,82.881727,Untapped,6.525,2.71,8.48,64.0
+49.0,56.0,6627.45,169.84,3,1.0,82.50544,82.881727,Untapped,6.525,2.71,8.48,64.0
+49.0,260.0,9565.99,236.06,60,16.0,5.0,82.881727,Untapped,6.525,2.71,8.48,64.0
+49.0,2.0,169.17,2.8,Nil,25.447094,82.50544,82.881727,Untapped,6.525,2.71,8.48,64.0
+49.0,72.0,2049.59,242.27,4,1.0,82.50544,82.881727,Untapped,6.525,2.71,8.48,64.0
+49.0,74.0,2218.76,245.07,4,1.0,0.0,82.881727,Untapped,6.525,2.71,8.48,64.0
+49.0,334.0,11784.8,481.13,64,17.0,5.0,82.881727,Untapped,6.525,2.71,8.48,64.0
+49.0,21.0,Mirzapur,Domestic,Ganga,25.447094,82.50544,82.881727,Untapped,6.525,2.71,8.48,64.0
+49.0,21.0,Town/ Catchment,Pollution Sources,Confluence River,25.447094,82.50544,82.881727,Untapped,6.525,2.71,8.48,64.0
+1.0,21.0,Uttarkashi,Domestic,Bhagirathi Left,30.731647,78.451569,82.881727,Untapped,6.525,2.71,8.48,64.0
+2.0,21.0,Uttarkashi,Domestic,"Bhagirathi
+Left",30.731823,78.433807,82.881727,Untapped,6.525,2.71,8.48,64.0
+3.0,21.0,Uttarkashi,Domestic,"Bhagirathi
+Right",30.730139,78.445817,82.881727,Untapped,6.525,2.71,8.48,64.0
+4.0,21.0,Uttarkashi,Domestic,"Bhagirathi
+Right",30.732265,78.446594,82.881727,Untapped,6.525,2.71,8.48,64.0
+5.0,21.0,Uttarkashi,Domestic,Bhagirathi Right,30.735481,78.450859,82.881727,Untapped,6.525,2.71,8.48,64.0
+6.0,21.0,Srinagar,Domestic,Alaknanda Left,30.22517,78.781511,82.881727,Untapped,6.525,2.71,8.48,64.0
+7.0,21.0,Devprayag,Domestic,"Bhagirathi
+Right",30.147178,78.597698,82.881727,Untapped,6.525,2.71,8.48,64.0
+8.0,21.0,Koudiyala,Domestic,Ganga Right,30.07532,78.494832,82.881727,Untapped,6.525,2.71,8.48,64.0
+9.0,21.0,Rishikesh,Domestic,Ganga Right,30.103193,78.298864,82.881727,Untapped,6.525,2.71,8.48,64.0
+10.0,21.0,Rishikesh,Domestic,Ganga Right,30.054407,78.254151,82.881727,Untapped,6.525,2.71,8.48,64.0
+11.0,21.0,Rishikesh,Mixed,Ganga Right,30.05528,78.265764,82.881727,Untapped,6.525,2.71,8.48,64.0
+12.0,21.0,Rishikesh,Domestic,Ganga Left,30.115168,78.310686,82.881727,Untapped,6.525,2.71,8.48,64.0
+13.0,21.0,Haridwar,Domestic,Ganga Right,29.898243,78.141296,82.881727,Untapped,6.525,2.71,8.48,64.0
+49.0,21.0,Haridwar,Domestic,Ganga Right,29.920399,78.097424,82.881727,Untapped,6.525,2.71,8.48,64.0
+15.0,21.0,Haridwar,Domestic,Ganga Right,29.920059,78.10395,82.881727,Untapped,6.525,2.71,8.48,64.0
+16.0,21.0,Haridwar,Domestic,Ganga Right,29.908855,78.13976,82.881727,Untapped,6.525,2.71,8.48,64.0
+17.0,21.0,Chamoli Gopeshwer,Domestic,Alaknanda- Right,30.4056129,79.3118057,82.881727,Untapped,6.525,2.71,8.48,64.0
+18.0,21.0,"Chamoli
+Gopeshwer",Domestic,"Alaknanda-
+Left",30.3968563,79.3206176,82.881727,Untapped,6.525,2.71,8.48,64.0
+19.0,21.0,Nandprayag,Domestic,Nandakini- Right,30.328613,78.320549,82.881727,Untapped,6.525,2.71,8.48,64.0
+20.0,21.0,Rudraprayag,Domestic,Alaknanda- Right,30.288889,78.985526,82.881727,Untapped,6.525,2.71,8.48,64.0
+21.0,21.0,Srikot,Domestic,"Alaknanda-
+Left",30.220538,78.810424,82.881727,Untapped,6.525,2.71,8.48,64.0
+22.0,21.0,Srikot,Domestic,"Alaknanda-
+Left",30.225179,78.813545,82.881727,Untapped,6.525,2.71,8.48,64.0
+23.0,21.0,Muni Ki Reti,Domestic,Alaknanda- Left,30.110045,78.308867,82.881727,Untapped,6.525,2.71,8.48,64.0
+24.0,21.0,"Muni Ki
+Reti",Domestic,"Chandreshwar
+Nagar drain",30.109032,78.30886,82.881727,Untapped,6.525,2.71,8.48,64.0
+25.0,21.0,"Muni Ki
+Reti",Domestic,"Chandreshwar
+Nagar drain",30.116892,78.284341,82.881727,Untapped,6.525,2.71,8.48,64.0
+1.0,21.0,Bijnor,Domestic,Ganga Left,29.338137,78.087072,82.881727,Untapped,6.525,2.71,8.48,64.0
+2.0,21.0,Bijnor,Mixed,Ganga Left,29.050874,78.092116,82.881727,Untapped,6.525,2.71,8.48,64.0
+3.0,21.0,Gajrola,Mixed,Ganga Left,28.806267,78.217377,82.881727,Untapped,6.525,2.71,8.48,64.0
+4.0,21.0,Garh,Domestic,Ganga Right,28.76354,78.14052,82.881727,Untapped,6.525,2.71,8.48,64.0
+5.0,21.0,Garh,Mixed,Ganga Right,28.66898,78.126007,82.881727,Untapped,6.525,2.71,8.48,64.0
+6.0,-1.0,Anupshahar,Domestic,Ganga Right,28.363,78.271,82.881727,Untapped,6.525,2.71,8.48,64.0
+7.0,-2.0,Anupshahar,Domestic,Ganga Right,28.355,78.269,82.881727,Untapped,6.525,2.71,8.48,64.0
+8.0,21.0,Farrukhabad,Mixed,Ganga Right,27.402362,79.622385,82.881727,Untapped,6.525,2.71,8.48,64.0
+9.0,21.0,Farrukhabad,Mixed,Ganga Right,27.401806,79.622889,82.881727,Untapped,6.525,2.71,8.48,64.0
+10.0,21.0,Farrukhabad,Domestic,Ganga Right,27.348133,79.644068,82.881727,Untapped,6.525,2.71,8.48,64.0
+11.0,21.0,Farrukhabad,Domestic,Ganga Right,27.214895,79.375469,82.881727,Untapped,6.525,2.71,8.48,64.0
+12.0,21.0,Farrukhabad,Domestic,Ganga Right,27.389402,79.634241,82.881727,Untapped,6.525,2.71,8.48,64.0
+13.0,21.0,Kanpur,Domestic,Ganga Right,26.30196,80.191209,82.881727,Untapped,6.525,2.71,8.48,64.0
+14.0,21.0,Kanpur,Domestic,Ganga Right,26.29467,80.19297,82.881727,Untapped,6.525,2.71,8.48,64.0
+15.0,21.0,Kanpur,Mixed,Ganga Right,26.292926,80.195968,82.881727,Untapped,6.525,2.71,8.48,64.0
+16.0,21.0,Kanpur,Domestic,Ganga Right,26.291414,80.204025,82.881727,Untapped,6.525,2.71,8.48,64.0
+17.0,21.0,Kanpur,Domestic,Ganga Right,26.2913,80.204,82.881727,Untapped,6.525,2.71,8.48,64.0
+18.0,21.0,Kanpur,Domestic,Ganga Right,26.292178,80.210943,82.881727,Untapped,6.525,2.71,8.48,64.0
+19.0,21.0,Kanpur,Domestic,Ganga Right,26.28448,80.21329,82.881727,Untapped,6.525,2.71,8.48,64.0
+20.0,21.0,Kanpur,Domestic,Ganga Right,26.284458,80.21336,82.881727,Untapped,6.525,2.71,8.48,64.0
+21.0,21.0,Kanpur,Domestic,Ganga Right,26.27562,80.2239,82.881727,Untapped,6.525,2.71,8.48,64.0
+22.0,21.0,Kanpur,Domestic,Ganga Right,26.28285,80.21567,82.881727,Untapped,6.525,2.71,8.48,64.0
+23.0,21.0,Kanpur,Domestic,Ganga Right,26.27328,80.22509,82.881727,Untapped,6.525,2.71,8.48,64.0
+24.0,-1.0,Kanpur,Mixed,Ganga Right,26.264,80.23382,82.881727,Untapped,6.525,2.71,8.48,64.0
+25.0,-2.0,Kanpur,Mixed,Ganga Right,26.264,80.23382,82.881727,Untapped,6.525,2.71,8.48,64.0
+26.0,-3.0,Kanpur,Mixed,Ganga Right,26.26413,80.23391,82.881727,Untapped,6.525,2.71,8.48,64.0
+49.0,21.0,Kanpur,Mixed,Ganga Right,26.26043,80.24302,82.881727,Untapped,6.525,2.71,8.48,64.0
+28.0,21.0,Kanpur,Mixed,Ganga Right,26.2551,80.2442,82.881727,Untapped,6.525,2.71,8.48,64.0
+29.0,21.0,Kanpur,Mixed,Ganga Right,26.2524,80.25887,82.881727,Untapped,6.525,2.71,8.48,64.0
+30.0,21.0,Kanpur,-,Ganga Right,26.27255,80.22395,82.881727,Untapped,6.525,2.71,8.48,64.0
+31.0,21.0,Unnao,Mixed,Ganga Left,26.383289,80.534429,82.881727,Untapped,6.525,2.71,8.48,64.0
+32.0,21.0,Unnao,Mixed,Ganga Left,26.490555,80.548325,82.881727,Untapped,6.525,2.71,8.48,64.0
+33.0,21.0,Raebareli/Pr ayagraj,Mixed,Ganga Left,25.981668,81.342153,82.881727,Untapped,6.525,2.71,8.48,64.0
+34.0,-1.0,Prayagraj,Domestic,Ganga Right,25.501902,81.855164,82.881727,Untapped,6.525,2.71,8.48,64.0
+35.0,-2.0,Prayagraj,Domestic,Ganga Right,25.501426,81.856125,82.881727,Untapped,6.525,2.71,8.48,64.0
+36.0,-3.0,Prayagraj,Domestic,Ganga Right,25.501418,81.853072,82.881727,Untapped,6.525,2.71,8.48,64.0
+37.0,-4.0,Prayagraj,Domestic,Ganga Right,25.500447,81.851452,82.881727,Untapped,6.525,2.71,8.48,64.0
+38.0,21.0,Prayagraj,Domestic,Ganga Right,25.447094,81.791847,82.881727,Untapped,6.525,2.71,8.48,64.0
+39.0,21.0,Prayagraj,Domestic,Ganga Right,25.447094,81.791847,82.881727,Untapped,6.525,2.71,8.48,64.0
+40.0,21.0,Prayagraj,Domestic,Ganga Right,25.27535,81.46324,82.881727,Untapped,6.525,2.71,8.48,64.0
+41.0,21.0,Prayagraj,Domestic,Ganga Right,25.27387,81.45269,82.881727,Untapped,6.525,2.71,8.48,64.0
+42.0,21.0,Prayagraj,Domestic,Ganga Right,25.453523,81.883188,82.881727,Untapped,6.525,2.71,8.48,64.0
+43.0,21.0,Prayagraj,Mixed,Ganga Right,25.366351,81.915966,82.881727,Untapped,6.525,2.71,8.48,64.0
+44.0,-1.0,Prayagraj,Domestic,Ganga Right,25.503981,81.86075,82.881727,Untapped,6.525,2.71,8.48,64.0
+45.0,-2.0,Prayagraj,Domestic,Ganga Right,25.503617,81.858941,82.881727,Untapped,6.525,2.71,8.48,64.0
+46.0,21.0,Prayagraj,Domestic,Ganga Right,25.49861,81.850079,82.881727,Untapped,6.525,2.71,8.48,64.0
+47.0,21.0,Prayagraj,Domestic,Ganga,25.264,81.542,82.881727,Untapped,6.525,2.71,8.48,64.0
+48.0,21.0,Prayagraj,Domestic,Ganga,25.416942,81.899447,82.881727,Untapped,6.525,2.71,8.48,64.0
+49.0,21.0,Prayagraj,Mixed,Ganga Right,25.32584,81.95143,82.881727,Untapped,6.525,2.71,8.48,64.0
+50.0,21.0,Mirzapur,Domestic,Ganga Right,25.93075,82.355,82.881727,Untapped,6.525,2.71,8.48,64.0
+51.0,21.0,Mirzapur,Domestic,Ganga Right,25.948,82.33168,82.881727,Untapped,6.525,2.71,8.48,64.0
+52.0,21.0,Mirzapur,Domestic,Ganga Right,25.947,82.33555,82.881727,Untapped,6.525,2.71,8.48,64.0
+53.0,21.0,Mirzapur,Domestic,Ganga Right,25.732,82.521123,82.881727,Untapped,6.525,2.71,8.48,64.0
+54.0,21.0,Varanasi,Domestic,Ganga Left,25.28305,83.009872,82.881727,Untapped,6.525,2.71,8.48,64.0
+55.0,21.0,Varanasi,Mixed,Ganga Right,25.249729,83.030759,82.881727,Untapped,6.525,2.71,8.48,64.0
+56.0,21.0,Varanasi,Mixed,Ganga Left,25.329262,83.043849,82.881727,Untapped,6.525,2.71,8.48,64.0
+57.0,21.0,Varanasi,Domestic,Ganga Left,25.1746,83.0024,82.881727,Untapped,6.525,2.71,8.48,64.0
+58.0,21.0,Varanasi,Domestic,Ganga Left,25.1934,83.0218,82.881727,Untapped,6.525,2.71,8.48,64.0
+59.0,21.0,Chandauli,Domestic,Ganga Right,25.325252,83.146338,82.881727,Untapped,6.525,2.71,8.48,64.0
+60.0,21.0,Ghazipur,Mixed,Ganga Right,25.56772,83.56707,82.881727,Untapped,6.525,2.71,8.48,64.0
+61.0,21.0,Mirzapur,Domestic,Ganga,25.168112,82.5011,82.881727,Untapped,6.525,2.71,8.48,64.0
+62.0,21.0,Mirzapur,Domestic,Ganga,25.167195,82.50276,82.881727,Untapped,6.525,2.71,8.48,64.0
+63.0,21.0,Mirzapur,Domestic,Ganga,25.1665,82.50544,82.881727,Untapped,6.525,2.71,8.48,64.0
+64.0,21.0,Varanasi,Domestic,Ganga,25.30992,83.01325,82.881727,Untapped,6.525,2.71,8.48,64.0
+65.0,21.0,Varanasi,Domestic,Ganga,25.31013,83.01352,82.881727,Untapped,6.525,2.71,8.48,64.0
+66.0,21.0,Varanasi,Domestic,Ganga,25.311568,83.01488,82.881727,Untapped,6.525,2.71,8.48,64.0
+67.0,21.0,Varanasi,Domestic,Ganga,25.312735,83.01624,82.881727,Untapped,6.525,2.71,8.48,64.0
+68.0,21.0,Varanasi,Domestic,Ganga,25.313973,83.01689,82.881727,Untapped,6.525,2.71,8.48,64.0
+69.0,21.0,Varanasi,Domestic,Ganga,25.31439,83.0172,82.881727,Untapped,6.525,2.71,8.48,64.0
+70.0,21.0,Varanasi,Domestic,Ganga,25.314742,83.0175,82.881727,Untapped,6.525,2.71,8.48,64.0
+71.0,21.0,Varanasi,Domestic,Ganga,25.315649,83.01905,82.881727,Untapped,6.525,2.71,8.48,64.0
+72.0,21.0,Varanasi,Domestic,Ganga,25.317257,83.02088,82.881727,Untapped,6.525,2.71,8.48,64.0
+73.0,21.0,Varanasi,Domestic,Ganga,25.319202,83.02425,82.881727,Untapped,6.525,2.71,8.48,64.0
+74.0,21.0,Varanasi,Domestic,Ganga,25.323676,83.03153,82.881727,Untapped,6.525,2.71,8.48,64.0
+75.0,21.0,Varanasi,Domestic,Ganga,25.27203,83.02298,82.881727,Untapped,6.525,2.71,8.48,64.0
+76.0,21.0,Varanasi,Domestic,Ganga,25.272615,83.02272,82.881727,Untapped,6.525,2.71,8.48,64.0
+77.0,21.0,Varanasi,Domestic,Ganga,25.274088,83.02208,82.881727,Untapped,6.525,2.71,8.48,64.0
+78.0,21.0,Varanasi,Domestic,Ganga,25.2679662,83.02456,82.881727,Untapped,6.525,2.71,8.48,64.0
+79.0,21.0,Ghazipur,Domestic,Ganga,25.537065,83.20322,82.881727,Untapped,6.525,2.71,8.48,64.0
+80.0,21.0,Ghazipur,Domestic,Ganga,25.535574,83.21201,82.881727,Untapped,6.525,2.71,8.48,64.0
+81.0,21.0,Ghazipur,Domestic,Ganga,25.534619,83.21614,82.881727,Untapped,6.525,2.71,8.48,64.0
+82.0,21.0,Ghazipur,Domestic,Ganga,25.534068,83.218567,82.881727,Untapped,6.525,2.71,8.48,64.0
+83.0,21.0,Ghazipur,Domestic,Ganga,25.53412,83.21944,82.881727,Untapped,6.525,2.71,8.48,64.0
+84.0,21.0,Ghazipur,Domestic,Ganga,25.533732,83.22055,82.881727,Untapped,6.525,2.71,8.48,64.0
+85.0,21.0,Ghazipur,Domestic,Ganga,25.533206,83.22328,82.881727,Untapped,6.525,2.71,8.48,64.0
+86.0,21.0,Ghazipur,Domestic,Ganga,25.53314,83.22547,82.881727,Untapped,6.525,2.71,8.48,64.0
+87.0,21.0,Chandauli,Mixed,Ganga,25.321188,83.14075,82.881727,Untapped,6.525,2.71,8.48,64.0
+88.0,21.0,Ghazipur,Domestic,Ganga,25.414933,83.5533,82.881727,Untapped,6.525,2.71,8.48,64.0
+89.0,21.0,Ghazipur,Domestic,Ganga,25.417188,83.55265,82.881727,Untapped,6.525,2.71,8.48,64.0
+90.0,21.0,Ghazipur,Domestic,Ganga,25.421661,83.5535,82.881727,Untapped,6.525,2.71,8.48,64.0
+91.0,21.0,Ghazipur,Domestic,Ganga,25.563056,83.55917,82.881727,Untapped,6.525,2.71,8.48,64.0
+92.0,21.0,Ghazipur,Domestic,Ganga,25.563333,83.55944,82.881727,Untapped,6.525,2.71,8.48,64.0
+93.0,21.0,Ghazipur,Domestic,Ganga,25.567222,83.56306,82.881727,Untapped,6.525,2.71,8.48,64.0
+94.0,21.0,Ghazipur,Domestic,Ganga,25.583058,83.59587,82.881727,Untapped,6.525,2.71,8.48,64.0
+95.0,21.0,Ghazipur,Domestic,Ganga,25.567664,83.56629,82.881727,Untapped,6.525,2.71,8.48,64.0
+96.0,21.0,Ghazipur,Domestic,Ganga,25.57324,83.57543,82.881727,Untapped,6.525,2.71,8.48,64.0
+97.0,21.0,Ghazipur,Domestic,Ganga,25.571707,83.57226,82.881727,Untapped,6.525,2.71,8.48,64.0
+98.0,21.0,Ghazipur,Domestic,Ganga,25.572455,83.57315,82.881727,Untapped,6.525,2.71,8.48,64.0
+99.0,21.0,Ghazipur,Domestic,Ganga,25.574322,83.57738,82.881727,Untapped,6.525,2.71,8.48,64.0
+100.0,21.0,Ghazipur,Domestic,Ganga,25.577631,83.58414,82.881727,Untapped,6.525,2.71,8.48,64.0
+101.0,21.0,Ghazipur,Domestic,Ganga,25.579146,83.58775,82.881727,Untapped,6.525,2.71,8.48,64.0
+102.0,21.0,Ghazipur,Domestic,Ganga,25.57984,83.58888,82.881727,Untapped,6.525,2.71,8.48,64.0
+103.0,21.0,Ghazipur,Domestic,Ganga,25.5808,83.59148,82.881727,Untapped,6.525,2.71,8.48,64.0
+104.0,21.0,Ghazipur,Domestic,Ganga,25.580932,83.59148,82.881727,Untapped,6.525,2.71,8.48,64.0
+105.0,21.0,Ghazipur,Domestic,Ganga,25.58215,83.594,82.881727,Untapped,6.525,2.71,8.48,64.0
+106.0,21.0,Ghazipur,Domestic,Ganga,25.582662,83.595,82.881727,Untapped,6.525,2.71,8.48,64.0
+107.0,21.0,Ghazipur,Domestic,Ganga,25.584181,83.59771,82.881727,Untapped,6.525,2.71,8.48,64.0
+108.0,21.0,Ghazipur,Domestic,Ganga,25.584453,83.59851,82.881727,Untapped,6.525,2.71,8.48,64.0
+109.0,21.0,Ghazipur,Domestic,Ganga,25.584671,83.59883,82.881727,Untapped,6.525,2.71,8.48,64.0
+110.0,21.0,Ghazipur,Domestic,Ganga,25.585168,83.59997,82.881727,Untapped,6.525,2.71,8.48,64.0
+111.0,21.0,Ghazipur,Domestic,Ganga,25.586251,83.60188,82.881727,Untapped,6.525,2.71,8.48,64.0
+112.0,21.0,Ghazipur,Domestic,Ganga,25.569527,83.56849,82.881727,Untapped,6.525,2.71,8.48,64.0
+113.0,21.0,Ghazipur,Domestic,Ganga,25.58678,83.60296,82.881727,Untapped,6.525,2.71,8.48,64.0
+114.0,21.0,Ballia,Domestic,Ganga,25.746837,84.14553,82.881727,Untapped,6.525,2.71,8.48,64.0
+115.0,21.0,Mirzapur,Domestic,Ganga,25.128219,82.87797,82.881727,Untapped,6.525,2.71,8.48,64.0
+116.0,21.0,Mirzapur,Domestic,Ganga,25.127152,82.877189,82.881727,Untapped,6.525,2.71,8.48,64.0
+117.0,21.0,Mirzapur,Domestic,Ganga,25.127301,82.877203,82.881727,Untapped,6.525,2.71,8.48,64.0
+118.0,21.0,Mirzapur,Domestic,Ganga,25.126676,82.87757,82.881727,Untapped,6.525,2.71,8.48,64.0
+119.0,21.0,Mirzapur,Domestic,Ganga,25.121726,82.87381,82.881727,Untapped,6.525,2.71,8.48,64.0
+120.0,21.0,Mirzapur,Domestic,Ganga,25.112119,82.85876,82.881727,Untapped,6.525,2.71,8.48,64.0
+121.0,21.0,Mirzapur,Domestic,Ganga,25.11316,82.860981,82.881727,Untapped,6.525,2.71,8.48,64.0
+122.0,21.0,Mirzapur,Domestic,Ganga,25.116458,82.87068,82.881727,Untapped,6.525,2.71,8.48,64.0
+123.0,21.0,Mirzapur,Domestic,Ganga,25.112267,82.858469,82.881727,Untapped,6.525,2.71,8.48,64.0
+124.0,21.0,Varanasi,Domestic,Ganga,25.272329,83.01551,82.881727,Untapped,6.525,2.71,8.48,64.0
+125.0,21.0,Varanasi,Domestic,Ganga,25.267417,83.01762,82.881727,Untapped,6.525,2.71,8.48,64.0
+126.0,21.0,Varanasi,Domestic,Ganga,25.29794,83.00757,82.881727,Untapped,6.525,2.71,8.48,64.0
+127.0,21.0,Varanasi,Domestic,Ganga,25.30095,83.00789,82.881727,Untapped,6.525,2.71,8.48,64.0
+128.0,21.0,Varanasi,Domestic,Ganga,25.303388,83.0083,82.881727,Untapped,6.525,2.71,8.48,64.0
+129.0,21.0,Varanasi,Domestic,Ganga,25.306925,83.01093,82.881727,Untapped,6.525,2.71,8.48,64.0
+130.0,21.0,Varanasi,Domestic,Ganga,25.308392,83.0119,82.881727,Untapped,6.525,2.71,8.48,64.0
+131.0,21.0,Mirzapur,Domestic,Ganga,25.308392,83.011903,82.881727,Untapped,6.525,2.71,8.48,64.0
+132.0,21.0,Mirzapur,Domestic,Ganga,25.447094,82.50544,82.881727,Untapped,6.525,2.71,8.48,64.0
+133.0,21.0,Mirzapur,Domestic,Ganga,25.165027,82.50783,82.881727,Untapped,6.525,2.71,8.48,64.0
+134.0,21.0,Mirzapur,Domestic,Ganga,25.447094,82.50544,82.881727,Untapped,6.525,2.71,8.48,64.0
+135.0,21.0,Mirzapur,Domestic,Ganga,25.164009,82.51074,82.881727,Untapped,6.525,2.71,8.48,64.0
+136.0,21.0,Mirzapur,Domestic,Ganga,25.162178,82.51307,82.881727,Untapped,6.525,2.71,8.48,64.0
+137.0,21.0,Mirzapur,Domestic,Ganga,25.447094,82.50544,82.881727,Untapped,6.525,2.71,8.48,64.0
+138.0,21.0,Mirzapur,Domestic,Ganga,25.447094,82.50544,82.881727,Untapped,6.525,2.71,8.48,64.0
+139.0,21.0,Mirzapur,Domestic,Ganga,25.447094,82.50544,82.881727,Untapped,6.525,2.71,8.48,64.0
+140.0,21.0,Mirzapur,Domestic,Ganga,25.447094,82.50544,82.881727,Untapped,6.525,2.71,8.48,64.0
+141.0,21.0,Mirzapur,Domestic,Ganga,25.447094,82.50544,82.881727,Untapped,6.525,2.71,8.48,64.0
+142.0,21.0,Mirzapur,Domestic,Ganga,25.160425,82.58829,82.881727,Untapped,6.525,2.71,8.48,64.0
+143.0,21.0,Mirzapur,Domestic,Ganga,25.16544,82.59365,82.881727,Untapped,6.525,2.71,8.48,64.0
+144.0,21.0,Mirzapur,Domestic,Ganga,25.447094,82.50544,82.881727,Untapped,6.525,2.71,8.48,64.0
+145.0,21.0,Mirzapur,Domestic,Ganga,25.166692,82.59494,82.881727,Untapped,6.525,2.71,8.48,64.0
+146.0,21.0,Mirzapur,Domestic,Ganga,25.168091,82.59541,82.881727,Untapped,6.525,2.71,8.48,64.0
+147.0,21.0,Mirzapur,Domestic,Ganga,25.447094,82.50544,82.881727,Untapped,6.525,2.71,8.48,64.0
+148.0,21.0,Mirzapur,Domestic,Ganga,25.447094,82.50544,82.881727,Untapped,6.525,2.71,8.48,64.0
+149.0,21.0,Mirzapur,Domestic,Ganga,25.251571,82.560009,82.881727,Untapped,6.525,2.71,8.48,64.0
+150.0,21.0,Mirzapur,Domestic,Ganga,25.175245,82.59777,82.881727,Untapped,6.525,2.71,8.48,64.0
+151.0,21.0,Mirzapur,Domestic,Ganga,25.133236,82.88415,82.881727,Untapped,6.525,2.71,8.48,64.0
+152.0,21.0,Mirzapur,Domestic,Ganga,25.128084,82.87755,82.881727,Untapped,6.525,2.71,8.48,64.0
+153.0,21.0,Mirzapur,Domestic,Ganga,25.131053,82.87882,82.881727,Untapped,6.525,2.71,8.48,64.0
+154.0,21.0,Mirzapur,Domestic,Ganga,25.447094,82.50544,82.881727,Untapped,6.525,2.71,8.48,64.0
+1.0,21.0,Buxer,Domestic,Ganga Right,25.581467,83.979951,82.881727,Untapped,6.525,2.71,8.48,64.0
+2.0,21.0,Buxer,Domestic,Ganga Right,25.57288,83.967427,82.881727,Untapped,6.525,2.71,8.48,64.0
+3.0,21.0,Buxer,Domestic,Ganga Right,25.576777,83.972406,82.881727,Untapped,6.525,2.71,8.48,64.0
+4.0,21.0,Buxer,Domestic,Ganga Right,25.583517,83.986033,82.881727,Untapped,6.525,2.71,8.48,64.0
+5.0,21.0,Buxer,Domestic,Ganga Right,25.639139,85.044167,82.881727,Untapped,6.525,2.71,8.48,64.0
+6.0,21.0,Patna,Domestic,Ganga Right,25.650874,85.08084,82.881727,Untapped,6.525,2.71,8.48,64.0
+7.0,21.0,Patna,Mixed,Ganga Right,25.642733,85.106083,82.881727,Untapped,6.525,2.71,8.48,64.0
+8.0,21.0,Patna,Domestic,Ganga Right,25.624167,85.124467,82.881727,Untapped,6.525,2.71,8.48,64.0
+9.0,21.0,Patna,Domestic,Ganga Right,25.623083,85.133933,82.881727,Untapped,6.525,2.71,8.48,64.0
+10.0,21.0,Patna,Domestic,Ganga Right,25.622483,85.150517,82.881727,Untapped,6.525,2.71,8.48,64.0
+11.0,21.0,Patna,Domestic,Ganga Right,25.6064,85.21785,82.881727,Untapped,6.525,2.71,8.48,64.0
+12.0,21.0,Munger,Domestic,Ganga Right,25.3975,86.523888,82.881727,Untapped,6.525,2.71,8.48,64.0
+13.0,21.0,Munger,Domestic,Ganga Right,25.394552,86.491729,82.881727,Untapped,6.525,2.71,8.48,64.0
+49.0,21.0,Bhagalpur,Domestic,Ganga Right,25.254781,86.973246,82.881727,Untapped,6.525,2.71,8.48,64.0
+15.0,21.0,Bhagalpur,Domestic,Ganga Right,25.254179,86.973699,82.881727,Untapped,6.525,2.71,8.48,64.0
+16.0,21.0,Bhagalpur,Domestic,Ganga Right,25.269424,87.026834,82.881727,Untapped,6.525,2.71,8.48,64.0
+17.0,21.0,Bhagalpur,Domestic,Ganga Right,25.255191,86.976822,82.881727,Untapped,6.525,2.71,8.48,64.0
+18.0,21.0,Bhagalpur,Domestic,Ganga Right,25.26017,86.988324,82.881727,Untapped,6.525,2.71,8.48,64.0
+19.0,21.0,Kahalgaon,Mixed,Ganga Right,25.252239,87.22992,82.881727,Untapped,6.525,2.71,8.48,64.0
+1.0,21.0,Sahebganj,Domestic,Ganga Right,25.252239,87.22992,82.881727,Untapped,6.525,2.71,8.48,64.0
+2.0,21.0,Sahebganj,Domestic,Ganga Left,25.247836,87.642379,82.881727,Untapped,6.525,2.71,8.48,64.0
+3.0,21.0,Sahibganj,Domestic,Ganga Right,25.055245,87.836623,82.881727,Untapped,6.525,2.71,8.48,64.0
+4.0,21.0,Sahibganj,Domestic,Ganga Right,25.056815,87.829289,82.881727,Untapped,6.525,2.71,8.48,64.0
+5.0,21.0,Sahibganj,Domestic,Ganga Right,25.05733,87.828064,82.881727,Untapped,6.525,2.71,8.48,64.0
+6.0,21.0,Sahibganj,Domestic,Ganga Right,25.055245,87.836623,82.881727,Untapped,6.525,2.71,8.48,64.0
+1.0,21.0,Jangipur,Domestic,Ganga Left,24.464735,88.069006,82.881727,Untapped,6.525,2.71,8.48,64.0
+2.0,21.0,Kalyani,Domestic,Ganga Left,22.974131,88.409981,82.881727,Untapped,6.525,2.71,8.48,64.0
+3.0,21.0,Halisahar,Domestic,Ganga Left,22.928131,88.410995,82.881727,Untapped,6.525,2.71,8.48,64.0
+4.0,21.0,Garifa,Domestic,Ganga Left,22.906976,88.405391,82.881727,Untapped,6.525,2.71,8.48,64.0
+5.0,21.0,Garifa,Mixed,Ganga Left,22.908544,88.406185,82.881727,Untapped,6.525,2.71,8.48,64.0
+6.0,21.0,Naihati,Domestic,Ganga Left,22.89316,88.41222,82.881727,Untapped,6.525,2.71,8.48,64.0
+7.0,21.0,Hooghly,Domestic,Ganga Right,22.953283,88.405553,82.881727,Untapped,6.525,2.71,8.48,64.0
+8.0,21.0,Hooghly,Domestic,Ganga Right,22.90892,88.400824,82.881727,Untapped,6.525,2.71,8.48,64.0
+9.0,21.0,Hooghly,Domestic,Ganga Right,22.997221,88.406586,82.881727,Untapped,6.525,2.71,8.48,64.0
+10.0,21.0,Hooghly,Mixed,Ganga Right,23.003944,88.410901,82.881727,Untapped,6.525,2.71,8.48,64.0
+11.0,21.0,Hooghly,Domestic,Ganga Right,22.52318,88.23314,82.881727,Untapped,6.525,2.71,8.48,64.0
+12.0,21.0,Chinsurah,Domestic,Ganga Right,22.912617,88.398112,82.881727,Untapped,6.525,2.71,8.48,64.0
+13.0,21.0,Chandannagar,Domestic,Ganga Right,22.856941,88.369966,82.881727,Untapped,6.525,2.71,8.48,64.0
+14.0,21.0,Bhatapara,Domestic,Ganga Left,22.871384,88.399027,82.881727,Untapped,6.525,2.71,8.48,64.0
+15.0,21.0,Bhatapara,Domestic,Ganga Left,22.880222,88.41326,82.881727,Untapped,6.525,2.71,8.48,64.0
+16.0,21.0,Baidyabati,Mixed,Ganga Right,22.780624,88.329764,82.881727,Untapped,6.525,2.71,8.48,64.0
+17.0,21.0,Ichapur,Domestic,Ganga Left,22.806031,88.353101,82.881727,Untapped,6.525,2.71,8.48,64.0
+18.0,21.0,Champdani,Mixed,Ganga Right,22.806132,88.353207,82.881727,Untapped,6.525,2.71,8.48,64.0
+19.0,21.0,Serampore,Domestic,Ganga Right,22.743743,88.355817,82.881727,Untapped,6.525,2.71,8.48,64.0
+20.0,21.0,Serampore,Domestic,Ganga Right,22.758033,88.341337,82.881727,Untapped,6.525,2.71,8.48,64.0
+21.0,21.0,Barrackpore,Domestic,Ganga Left,22.769605,88.340448,82.881727,Untapped,6.525,2.71,8.48,64.0
+22.0,21.0,Barrackpore,Domestic,Ganga Left,22.750508,88.364242,82.881727,Untapped,6.525,2.71,8.48,64.0
+23.0,21.0,Barrackpore,Domestic,Ganga Left,22.768942,88.345204,82.881727,Untapped,6.525,2.71,8.48,64.0
+24.0,21.0,Titagarh,Mixed,Ganga Left,22.733627,88.363508,82.881727,Untapped,6.525,2.71,8.48,64.0
+25.0,21.0,Rishra,Mixed,Ganga Right,22.724146,88.35563,82.881727,Untapped,6.525,2.71,8.48,64.0
+26.0,21.0,"Rishra &
+Konnagar",Mixed,Ganga Right,22.71415,88.356602,82.881727,Untapped,6.525,2.71,8.48,64.0
+49.0,21.0,Khardah,Domestic,Ganga Left,22.72587,88.366067,82.881727,Untapped,6.525,2.71,8.48,64.0
+28.0,21.0,Khardah,Domestic,Ganga Left,22.772349,88.33602,82.881727,Untapped,6.525,2.71,8.48,64.0
+29.0,21.0,Khardah,Mixed,Ganga Right,22.79976,88.349396,82.881727,Untapped,6.525,2.71,8.48,64.0
+30.0,21.0,Bally,Domestic,Ganga Right,22.642854,88.352733,82.881727,Untapped,6.525,2.71,8.48,64.0
+31.0,21.0,Bally,Mixed,Ganga Right,22.655,88.3475,82.881727,Untapped,6.525,2.71,8.48,64.0
+32.0,-1.0,Belur,Domestic,Ganga Right,22.619721,88.360947,82.881727,Untapped,6.525,2.71,8.48,64.0
+33.0,21.0,Baranagar,Mixed,Ganga Left,22.675308,88.365233,82.881727,Untapped,6.525,2.71,8.48,64.0
+34.0,21.0,Baranagar,Domestic,Ganga Left,22.684166,88.366111,82.881727,Untapped,6.525,2.71,8.48,64.0
+35.0,21.0,Baranagar,Domestic,Ganga Left,22.636682,88.363629,82.881727,Untapped,6.525,2.71,8.48,64.0
+36.0,21.0,Chitpur,Domestic,Ganga Left,22.606978,88.374592,82.881727,Untapped,6.525,2.71,8.48,64.0
+37.0,21.0,Cossipore,Domestic,Ganga Left,22.613378,88.368588,82.881727,Untapped,6.525,2.71,8.48,64.0
+38.0,21.0,Shobhabazar/ Chorial,Domestic,Ganga Left,22.52567,88.245923,82.881727,Untapped,6.525,2.71,8.48,64.0
+39.0,21.0,Howrah,Domestic,Ganga Left,22.844062,88.378499,82.881727,Untapped,6.525,2.71,8.48,64.0
+40.0,21.0,Howrah,Mixed,Ganga Right,22.576398,88.340144,82.881727,Untapped,6.525,2.71,8.48,64.0
+41.0,21.0,Howrah,Mixed,Ganga Right,22.3083,88.336972,82.881727,Untapped,6.525,2.71,8.48,64.0
+42.0,21.0,Howrah,Mixed,Ganga Right,22.562088,88.327223,82.881727,Untapped,6.525,2.71,8.48,64.0
+43.0,21.0,Howrah,Domestic,Ganga Right,22.562488,88.229726,82.881727,Untapped,6.525,2.71,8.48,64.0
+44.0,21.0,Kalighat,Domestic,Ganga Left,22.550672,88.324542,82.881727,Untapped,6.525,2.71,8.48,64.0
+45.0,21.0,Kalighat,Domestic,Ganga Left,22.858406,88.242108,82.881727,Untapped,6.525,2.71,8.48,64.0
+46.0,21.0,Khidderpore,Mixed,Ganga Left,22.547839,88.289185,82.881727,Untapped,6.525,2.71,8.48,64.0
+47.0,21.0,Shibpur,Domestic,Ganga Right,22.56069,88.32582,82.881727,Untapped,6.525,2.71,8.48,64.0
+48.0,21.0,Garden Reach,Domestic,Ganga Left,22.955611,88.423912,82.881727,Untapped,6.525,2.71,8.48,64.0
+49.0,21.0,Garden Reach,Domestic,Ganga Right,22.57117,88335156.0,82.881727,Untapped,6.525,2.71,8.48,64.0
+50.0,21.0,Sankrail,Mixed,Ganga Right,22.556958,88.276653,82.881727,Untapped,6.525,2.71,8.48,64.0
+51.0,21.0,Sankrail,Domestic,Ganga Right,22.542507,88.231924,82.881727,Untapped,6.525,2.71,8.48,64.0
+52.0,21.0,Sankrail,Domestic,Ganga Right,22.566043,88.244945,82.881727,Untapped,6.525,2.71,8.48,64.0
+53.0,21.0,Sankrail/ Sarenga,Mixed,Ganga Right,22.521185,88.206792,82.881727,Untapped,6.525,2.71,8.48,64.0
+54.0,21.0,Budge Budge,Domestic,Ganga Left,22.528699,88.247776,82.881727,Untapped,6.525,2.71,8.48,64.0
+55.0,21.0,Jagatddal,Domestic,Ganga Left,22.858406,88.374592,82.881727,Untapped,6.525,2.71,8.48,64.0
+56.0,21.0,Bandel,Domestic,Ganga Right,22.918529,88.395952,82.881727,Untapped,6.525,2.71,8.48,64.0
+1.0,21.0,Lakshar,Mixed,Banganga Left,29.629322,78.018041,82.881727,Untapped,6.525,2.71,8.48,64.0
+2.0,21.0,Haridwar,Domestic,Sukhi Nadi Right- Ramganga,29.871303,78.074109,82.881727,Untapped,6.525,2.71,8.48,64.0
+1.0,21.0,Seohara,Mixed,Chhoti Ganga- Ramganga,29.119835,78.668716,82.881727,Untapped,6.525,2.71,8.48,64.0
+2.0,21.0,Rampur,Mixed,Ramganga Right,28.769047,79.024831,82.881727,Untapped,6.525,2.71,8.48,64.0
+3.0,21.0,Moradabad,Mixed,Ramganga Right,28.772019,78.817265,82.881727,Untapped,6.525,2.71,8.48,64.0
+4.0,1.0,Moradabad,Domestic,Ramganga Right,28.847059,78.784073,82.881727,Untapped,6.525,2.71,8.48,64.0
+5.0,2.0,Moradabad,Domestic,Ramganga Right,28.844451,78.786384,82.881727,Untapped,6.525,2.71,8.48,64.0
+6.0,21.0,Moradabad,Domestic,Ramganga Right,28.847593,78.783044,82.881727,Untapped,6.525,2.71,8.48,64.0
+7.0,21.0,Moradabad,Domestic,"Ramganga
+Left",28.890677,78.74358,82.881727,Untapped,6.525,2.71,8.48,64.0
+8.0,21.0,Moradabad,Domestic,Ramganga Left,28.889663,78.745398,82.881727,Untapped,6.525,2.71,8.48,64.0
+9.0,21.0,Moradabad,Domestic,Ramganga Right,28.872603,78.757709,82.881727,Untapped,6.525,2.71,8.48,64.0
+49.0,21.0,Town/ Catchment,Pollution Sources,Confluence River,25.447094,82.50544,82.881727,"Tapped
+/Untapped / Interim measures/
+STP Outlet",6.525,2.71,8.48,64.0
+1.0,21.0,Bijnor,Domestic,Ganga Left,29.338137,78.087072,82.881727,Untapped,282.0,0.96,3.4,64.0
+2.0,21.0,Bijnor,Mixed,Ganga Left,29.050874,78.092116,82.881727,Untapped,70.56,0.27,3.8,64.0
+3.0,21.0,Gajrola,Mixed,Ganga Left,28.806267,78.217377,82.881727,Untapped,6.525,2.71,213.0,64.0
+4.0,21.0,Garh,Domestic,Ganga Right,28.76354,78.14052,82.881727,Untapped,5.01,0.04,8.9,64.0
+6.0,-1.0,Anupshahar,Domestic,Ganga Right,28.363,78.271,82.881727,STP Outlet,6.525,2.71,25.0,64.0
+7.0,-2.0,Anupshahar,Domestic,Ganga Right,28.355,78.269,82.881727,STP Outlet,6.525,2.71,8.48,64.0
+8.0,21.0,Farrukhabad,Mixed,Ganga Right,27.402362,79.622385,82.881727,Untapped,20.68,1.23,59.6,64.0
+9.0,21.0,Farrukhabad,Mixed,Ganga Right,27.401806,79.622889,82.881727,Untapped,7.87,0.67,85.2,64.0
+10.0,21.0,Farrukhabad,Domestic,Ganga Right,27.348133,79.644068,82.881727,Untapped,20.08,0.83,41.2,64.0
+11.0,21.0,Farrukhabad,Domestic,Ganga Right,27.214895,79.375469,82.881727,Untapped,24.8,1.64,66.2,64.0
+12.0,21.0,Farrukhabad,Domestic,Ganga Right,27.389402,79.634241,82.881727,Untapped,3.54,0.13,36.7,64.0
+49.0,21.0,Town/ Catchment,Pollution Sources,Confluence River,25.447094,82.50544,82.881727,"Tapped
+/Untapped / Interim measures/ STP Outlet",6.525,2.71,8.48,64.0
+13.0,21.0,Kanpur,Domestic,Ganga Right,26.30196,80.191209,82.881727,Untapped,23.0,1.23,53.6,64.0
+14.0,21.0,Kanpur,Domestic,Ganga Right,26.29467,80.19297,82.881727,Tapped,6.525,2.71,8.48,64.0
+15.0,21.0,Kanpur,Mixed,Ganga Right,26.292926,80.195968,82.881727,Tapped,6.525,2.71,8.48,64.0
+16.0,21.0,Kanpur,Domestic,Ganga Right,26.291414,80.204025,82.881727,Tapped,6.525,2.71,8.48,64.0
+17.0,21.0,Kanpur,Domestic,Ganga Right,26.2913,80.204,82.881727,Tapped,6.525,2.71,8.48,64.0
+18.0,21.0,Kanpur,Domestic,Ganga Right,26.292178,80.210943,82.881727,Tapped,6.525,2.71,8.48,64.0
+19.0,21.0,Kanpur,Domestic,Ganga Right,26.28448,80.21329,82.881727,Tapped,6.525,2.71,8.48,64.0
+20.0,21.0,Kanpur,Domestic,Ganga Right,26.284458,80.21336,82.881727,Tapped,6.525,2.71,8.48,64.0
+21.0,21.0,Kanpur,Domestic,Ganga Right,26.27562,80.2239,82.881727,Tapped,6.525,2.71,8.48,64.0
+22.0,21.0,Kanpur,Domestic,Ganga Right,26.28285,80.21567,82.881727,Tapped,6.525,2.71,8.48,64.0
+23.0,21.0,Kanpur,Domestic,Ganga Right,26.27328,80.22509,82.881727,Tapped,6.525,2.71,8.48,64.0
+24.0,-1.0,Kanpur,Mixed,Ganga Right,26.264,80.23382,82.881727,Untapped,23.65,0.9,38.2,64.0
+25.0,-2.0,Kanpur,Mixed,Ganga Right,26.264,80.23382,82.881727,Tapped,6.525,2.71,8.48,64.0
+26.0,-3.0,Kanpur,Mixed,Ganga Right,26.26413,80.23391,82.881727,Tapped,6.525,2.71,8.48,64.0
+49.0,21.0,Kanpur,Mixed,Ganga Right,26.26043,80.24302,82.881727,Tapped,6.525,2.71,8.48,64.0
+28.0,21.0,Kanpur,Mixed,Ganga Right,26.2551,80.2442,82.881727,Tapped,6.525,2.71,8.48,64.0
+29.0,21.0,Kanpur,Mixed,Ganga Right,26.2524,80.25887,82.881727,Tapped,6.525,2.71,8.48,64.0
+30.0,21.0,Kanpur,-,Ganga Right,26.27255,80.22395,82.881727,Tapped,6.525,2.71,8.48,64.0
+31.0,21.0,Unnao,Mixed,Ganga Left,26.383289,80.534429,82.881727,Untapped,35.42,3.61,102.0,64.0
+33.0,21.0,Raebareli/Pr ayagraj,Mixed,Ganga Left,25.981668,81.342153,82.881727,Untapped,38.12,0.19,5.0,64.0
+34.0,-1.0,Prayagraj,Domestic,Ganga Right,25.501902,81.855164,82.881727,Tapped,6.525,2.71,8.48,64.0
+35.0,-2.0,Prayagraj,Domestic,Ganga Right,25.501426,81.856125,82.881727,Tapped,6.525,2.71,8.48,64.0
+36.0,-3.0,Prayagraj,Domestic,Ganga Right,25.501418,81.853072,82.881727,Untapped,0.38,0.01,30.0,64.0
+37.0,-4.0,Prayagraj,Domestic,Ganga Right,25.500447,81.851452,82.881727,Untapped,133.05,3.73,28.0,64.0
+38.0,21.0,Prayagraj,Domestic,Ganga Right,25.447094,81.791847,82.881727,Untapped,1.23,0.04,29.0,64.0
+39.0,21.0,Prayagraj,Domestic,Ganga Right,25.447094,81.791847,82.881727,Untapped,8.64,0.22,26.0,64.0
+40.0,21.0,Prayagraj,Domestic,Ganga Right,25.27535,81.46324,82.881727,Tapped,6.525,2.71,8.48,64.0
+41.0,21.0,Prayagraj,Domestic,Ganga Right,25.27387,81.45269,82.881727,Tapped,6.525,2.71,8.48,64.0
+42.0,21.0,Prayagraj,Domestic,Ganga Right,25.453523,81.883188,82.881727,Untapped,19.35,0.52,27.0,64.0
+43.0,21.0,Prayagraj,Mixed,Ganga Right,25.366351,81.915966,82.881727,Interim Measures,37.93,1.06,28.0,64.0
+44.0,-1.0,Prayagraj,Domestic,Ganga Right,25.503981,81.86075,82.881727,Untapped,12.67,0.35,28.0,64.0
+45.0,-2.0,Prayagraj,Domestic,Ganga Right,25.503617,81.858941,82.881727,Tapped,6.525,2.71,8.48,64.0
+46.0,21.0,Prayagraj,Domestic,Ganga Right,25.49861,81.850079,82.881727,Tapped,6.525,2.71,8.48,64.0
+47.0,21.0,Prayagraj,Domestic,Ganga,25.264,81.542,82.881727,Untapped,1.62,0.06,38.0,64.0
+48.0,21.0,Prayagraj,Domestic,Ganga,25.416942,81.899447,82.881727,Interim Measures,26.88,0.75,28.0,64.0
+49.0,21.0,Prayagraj,Mixed,Ganga Right,25.32584,81.95143,82.881727,Untapped,42.54,1.06,25.0,64.0
+50.0,21.0,Mirzapur,Domestic,Ganga Right,25.93075,82.355,82.881727,Untapped,27.65,1.49,54.0,64.0
+51.0,21.0,Mirzapur,Domestic,Ganga Right,25.948,82.33168,82.881727,Untapped,6.57,0.37,56.0,64.0
+52.0,21.0,Mirzapur,Domestic,Ganga Right,25.947,82.33555,82.881727,Untapped,0.5,0.03,54.0,64.0
+53.0,21.0,Mirzapur,Domestic,Ganga Right,25.732,82.521123,82.881727,Untapped,0.41,0.02,54.0,64.0
+54.0,21.0,Varanasi,Domestic,Ganga Left,25.28305,83.009872,82.881727,Interim Measures,177.74,12.09,68.0,64.0
+55.0,21.0,Varanasi,Mixed,Ganga Right,25.249729,83.030759,82.881727,Untapped,14.74,1.06,72.0,64.0
+56.0,21.0,Varanasi,Mixed,Ganga Left,25.329262,83.043849,82.881727,Untapped,318.92,2.68,8.4,64.0
+57.0,21.0,Varanasi,Domestic,Ganga Left,25.1746,83.0024,82.881727,Tapped,6.525,2.71,8.48,64.0
+58.0,21.0,Varanasi,Domestic,Ganga Left,25.1934,83.0218,82.881727,Interim Measures,53.08,2.97,56.0,64.0
+59.0,21.0,Chandauli,Domestic,Ganga Right,25.325252,83.146338,82.881727,Untapped,7.07,0.3,42.0,64.0
+60.0,21.0,Ghazipur,Mixed,Ganga Right,25.56772,83.56707,82.881727,Untapped,6.525,2.71,36.0,64.0
+61.0,21.0,Mirzapur,Domestic,Ganga,25.168112,82.5011,82.881727,Untapped,2.16,0.12,56.0,64.0
+62.0,21.0,Mirzapur,Domestic,Ganga,25.167195,82.50276,82.881727,Untapped,1.43,0.07,48.0,64.0
+63.0,21.0,Mirzapur,Domestic,Ganga,25.1665,82.50544,82.881727,Untapped,0.58,0.03,52.0,64.0
+64.0,21.0,Varanasi,Domestic,Ganga,25.30992,83.01325,82.881727,Tapped,6.525,2.71,8.48,64.0
+65.0,21.0,Varanasi,Domestic,Ganga,25.31013,83.01352,82.881727,Tapped,6.525,2.71,8.48,64.0
+66.0,21.0,Varanasi,Domestic,Ganga,25.311568,83.01488,82.881727,Tapped,6.525,2.71,8.48,64.0
+67.0,21.0,Varanasi,Domestic,Ganga,25.312735,83.01624,82.881727,Tapped,6.525,2.71,8.48,64.0
+68.0,21.0,Varanasi,Domestic,Ganga,25.313973,83.01689,82.881727,Tapped,6.525,2.71,8.48,64.0
+69.0,21.0,Varanasi,Domestic,Ganga,25.31439,83.0172,82.881727,Tapped,6.525,2.71,8.48,64.0
+70.0,21.0,Varanasi,Domestic,Ganga,25.314742,83.0175,82.881727,Tapped,6.525,2.71,8.48,64.0
+71.0,21.0,Varanasi,Domestic,Ganga,25.315649,83.01905,82.881727,Tapped,6.525,2.71,8.48,64.0
+72.0,21.0,Varanasi,Domestic,Ganga,25.317257,83.02088,82.881727,Tapped,6.525,2.71,8.48,64.0
+73.0,21.0,Varanasi,Domestic,Ganga,25.319202,83.02425,82.881727,Tapped,6.525,2.71,8.48,64.0
+74.0,21.0,Varanasi,Domestic,Ganga,25.323676,83.03153,82.881727,Tapped,6.525,2.71,8.48,64.0
+75.0,21.0,Varanasi,Domestic,Ganga,25.27203,83.02298,82.881727,Untapped,1.04,0.05,44.0,64.0
+77.0,21.0,Varanasi,Domestic,Ganga,25.274088,83.02208,82.881727,Untapped,0.77,0.04,50.0,64.0
+78.0,21.0,Varanasi,Domestic,Ganga,25.2679662,83.02456,82.881727,Untapped,6.525,2.71,48.0,64.0
+79.0,21.0,Ghazipur,Domestic,Ganga,25.537065,83.20322,82.881727,Untapped,6.525,2.71,42.0,64.0
+80.0,21.0,Ghazipur,Domestic,Ganga,25.535574,83.21201,82.881727,Untapped,2.61,0.13,50.0,64.0
+81.0,21.0,Ghazipur,Domestic,Ganga,25.534619,83.21614,82.881727,Untapped,6.525,2.71,46.0,64.0
+82.0,21.0,Ghazipur,Domestic,Ganga,25.534068,83.218567,82.881727,Untapped,6.525,2.71,52.0,64.0
+83.0,21.0,Ghazipur,Domestic,Ganga,25.53412,83.21944,82.881727,Untapped,1.15,0.06,48.0,64.0
+84.0,21.0,Ghazipur,Domestic,Ganga,25.533732,83.22055,82.881727,Untapped,3.78,0.18,48.0,64.0
+85.0,21.0,Ghazipur,Domestic,Ganga,25.533206,83.22328,82.881727,Untapped,6.525,2.71,56.0,64.0
+86.0,21.0,Ghazipur,Domestic,Ganga,25.53314,83.22547,82.881727,Untapped,1.43,0.07,50.0,64.0
+87.0,21.0,Chandauli,Mixed,Ganga,25.321188,83.14075,82.881727,Untapped,59.4,3.68,62.0,64.0
+88.0,21.0,Ghazipur,Domestic,Ganga,25.414933,83.5533,82.881727,Untapped,1.04,0.06,58.0,64.0
+89.0,21.0,Ghazipur,Domestic,Ganga,25.417188,83.55265,82.881727,Untapped,2.49,0.16,66.0,64.0
+90.0,21.0,Ghazipur,Domestic,Ganga,25.421661,83.5535,82.881727,Untapped,6.525,2.71,62.0,64.0
+91.0,21.0,Ghazipur,Domestic,Ganga,25.563056,83.55917,82.881727,Untapped,6.525,2.71,48.0,64.0
+92.0,21.0,Ghazipur,Domestic,Ganga,25.563333,83.55944,82.881727,Untapped,3.55,0.18,52.0,64.0
+93.0,21.0,Ghazipur,Domestic,Ganga,25.567222,83.56306,82.881727,Untapped,1.87,0.12,62.0,64.0
+94.0,21.0,Ghazipur,Domestic,Ganga,25.583058,83.59587,82.881727,Untapped,6.525,2.71,50.0,64.0
+95.0,21.0,Ghazipur,Domestic,Ganga,25.567664,83.56629,82.881727,Untapped,9.33,0.54,58.0,64.0
+97.0,21.0,Ghazipur,Domestic,Ganga,25.571707,83.57226,82.881727,Untapped,8.36,0.55,66.0,64.0
+98.0,21.0,Ghazipur,Domestic,Ganga,25.572455,83.57315,82.881727,Untapped,6.525,2.71,62.0,64.0
+99.0,21.0,Ghazipur,Domestic,Ganga,25.574322,83.57738,82.881727,Untapped,3.59,0.17,48.0,64.0
+100.0,21.0,Ghazipur,Domestic,Ganga,25.577631,83.58414,82.881727,Untapped,0.97,0.06,58.0,64.0
+101.0,21.0,Ghazipur,Domestic,Ganga,25.579146,83.58775,82.881727,Untapped,6.525,2.71,48.0,64.0
+102.0,21.0,Ghazipur,Domestic,Ganga,25.57984,83.58888,82.881727,Untapped,6.525,2.71,48.0,64.0
+103.0,21.0,Ghazipur,Domestic,Ganga,25.5808,83.59148,82.881727,Untapped,6.525,2.71,60.0,64.0
+104.0,21.0,Ghazipur,Domestic,Ganga,25.580932,83.59148,82.881727,Untapped,6.525,2.71,54.0,64.0
+105.0,21.0,Ghazipur,Domestic,Ganga,25.58215,83.594,82.881727,Untapped,15.29,0.86,56.0,64.0
+106.0,21.0,Ghazipur,Domestic,Ganga,25.582662,83.595,82.881727,Untapped,6.525,2.71,52.0,64.0
+107.0,21.0,Ghazipur,Domestic,Ganga,25.584181,83.59771,82.881727,Untapped,6.525,2.71,44.0,64.0
+108.0,21.0,Ghazipur,Domestic,Ganga,25.584453,83.59851,82.881727,Untapped,6.525,2.71,40.0,64.0
+110.0,21.0,Ghazipur,Domestic,Ganga,25.585168,83.59997,82.881727,Untapped,6.525,2.71,46.0,64.0
+111.0,21.0,Ghazipur,Domestic,Ganga,25.586251,83.60188,82.881727,Untapped,1.74,0.1,58.0,64.0
+112.0,21.0,Ghazipur,Domestic,Ganga,25.569527,83.56849,82.881727,Untapped,6.525,2.71,64.0,64.0
+113.0,21.0,Ghazipur,Domestic,Ganga,25.58678,83.60296,82.881727,Untapped,6.525,2.71,52.0,64.0
+114.0,21.0,Ballia,Domestic,Ganga,25.746837,84.14553,82.881727,Untapped,529.94,2.72,5.14,64.0
+115.0,21.0,Mirzapur,Domestic,Ganga,25.128219,82.87797,82.881727,Untapped,2.33,0.11,48.0,64.0
+116.0,21.0,Mirzapur,Domestic,Ganga,25.127152,82.877189,82.881727,Untapped,6.525,2.71,50.0,64.0
+118.0,21.0,Mirzapur,Domestic,Ganga,25.126676,82.87757,82.881727,Untapped,0.13,0.007,56.0,64.0
+120.0,21.0,Mirzapur,Domestic,Ganga,25.112119,82.85876,82.881727,Untapped,0.27,0.014,50.0,64.0
+122.0,21.0,Mirzapur,Domestic,Ganga,25.116458,82.87068,82.881727,Untapped,0.29,0.02,52.0,64.0
+124.0,21.0,Varanasi,Domestic,Ganga,25.272329,83.01551,82.881727,Untapped,29.35,1.91,65.0,64.0
+125.0,21.0,Varanasi,Domestic,Ganga,25.267417,83.01762,82.881727,Untapped,33.01,1.98,60.0,64.0
+126.0,21.0,Varanasi,Domestic,Ganga,25.29794,83.00757,82.881727,Tapped,6.525,2.71,8.48,64.0
+127.0,21.0,Varanasi,Domestic,Ganga,25.30095,83.00789,82.881727,Tapped,6.525,2.71,8.48,64.0
+128.0,21.0,Varanasi,Domestic,Ganga,25.303388,83.0083,82.881727,Tapped,6.525,2.71,8.48,64.0
+129.0,21.0,Varanasi,Domestic,Ganga,25.306925,83.01093,82.881727,Tapped,6.525,2.71,8.48,64.0
+130.0,21.0,Varanasi,Domestic,Ganga,25.308392,83.0119,82.881727,Tapped,6.525,2.71,8.48,64.0
+131.0,21.0,Mirzapur,Domestic,Ganga,25.308392,83.011903,82.881727,Tapped,6.525,2.71,8.48,64.0
+132.0,21.0,Mirzapur,Domestic,Ganga,25.447094,82.50544,82.881727,Tapped,6.525,2.71,8.48,64.0
+133.0,21.0,Mirzapur,Domestic,Ganga,25.165027,82.50783,82.881727,Untapped,0.97,0.04,44.0,64.0
+134.0,21.0,Mirzapur,Domestic,Ganga,25.447094,82.50544,82.881727,Tapped,6.525,2.71,8.48,64.0
+135.0,21.0,Mirzapur,Domestic,Ganga,25.164009,82.51074,82.881727,Untapped,0.02,0.0,46.0,64.0
+136.0,21.0,Mirzapur,Domestic,Ganga,25.162178,82.51307,82.881727,Untapped,1.26,0.06,48.0,64.0
+137.0,21.0,Mirzapur,Domestic,Ganga,25.447094,82.50544,82.881727,Tapped,6.525,2.71,8.48,64.0
+138.0,21.0,Mirzapur,Domestic,Ganga,25.447094,82.50544,82.881727,Tapped,6.525,2.71,8.48,64.0
+139.0,21.0,Mirzapur,Domestic,Ganga,25.447094,82.50544,82.881727,Tapped,6.525,2.71,8.48,64.0
+140.0,21.0,Mirzapur,Domestic,Ganga,25.447094,82.50544,82.881727,Tapped,6.525,2.71,8.48,64.0
+141.0,21.0,Mirzapur,Domestic,Ganga,25.447094,82.50544,82.881727,Tapped,6.525,2.71,8.48,64.0
+142.0,21.0,Mirzapur,Domestic,Ganga,25.160425,82.58829,82.881727,Untapped,1.64,0.085,52.0,64.0
+143.0,21.0,Mirzapur,Domestic,Ganga,25.16544,82.59365,82.881727,Untapped,0.03,0.002,60.0,64.0
+145.0,21.0,Mirzapur,Domestic,Ganga,25.166692,82.59494,82.881727,Untapped,0.39,0.02,46.0,64.0
+146.0,21.0,Mirzapur,Domestic,Ganga,25.168091,82.59541,82.881727,Untapped,0.6,0.03,50.0,64.0
+149.0,21.0,Mirzapur,Domestic,Ganga,25.251571,82.560009,82.881727,Untapped,5.01,0.26,52.0,64.0
+150.0,21.0,Mirzapur,Domestic,Ganga,25.175245,82.59777,82.881727,Untapped,3.35,0.18,54.0,64.0
+151.0,21.0,Mirzapur,Domestic,Ganga,25.133236,82.88415,82.881727,Untapped,6.48,0.32,50.0,64.0
+152.0,21.0,Mirzapur,Domestic,Ganga,25.128084,82.87755,82.881727,Untapped,0.71,0.04,52.0,64.0
+153.0,21.0,Mirzapur,Domestic,Ganga,25.131053,82.87882,82.881727,Untapped,0.97,0.04,44.0,64.0
+154.0,21.0,Mirzapur,Domestic,Ganga,25.447094,82.50544,82.881727,-,6.525,2.71,8.48,64.0
+49.0,21.0,Mirzapur,Domestic,Ganga,25.447094,82.50544,82.881727,Untapped,2185.04,55.59,8.48,64.0
+49.0,21.0,Town/ Catchment,Pollution Sources,Confluence River,25.447094,82.50544,82.881727,"Tapped
+/Untapped /
+Interim measures",6.525,2.71,8.48,64.0
+1.0,21.0,Buxer,Domestic,Ganga Right,25.581467,83.979951,82.881727,Untapped,2.37,0.207,87.0,64.0
+2.0,21.0,Buxer,Domestic,Ganga Right,25.57288,83.967427,82.881727,Untapped,16.0,0.08,5.0,64.0
+3.0,21.0,Buxer,Domestic,Ganga Right,25.576777,83.972406,82.881727,"Interim
+Measures",3.86,0.029,94.0,64.0
+4.0,21.0,Buxer,Domestic,Ganga Right,25.583517,83.986033,82.881727,Untapped,11.34,0.261,23.0,64.0
+5.0,21.0,Buxer,Domestic,Ganga Right,25.639139,85.044167,82.881727,Interim Measures,15.81,0.127,8.0,64.0
+6.0,21.0,Patna,Domestic,Ganga Right,25.650874,85.08084,82.881727,Untapped,44.92,0.225,5.0,64.0
+7.0,21.0,Patna,Mixed,Ganga Right,25.642733,85.106083,82.881727,Untapped,78.38,0.62,8.0,64.0
+8.0,21.0,Patna,Domestic,Ganga Right,25.624167,85.124467,82.881727,"Interim
+Measures",173.11,1.43,8.3,64.0
+9.0,21.0,Patna,Domestic,Ganga Right,25.623083,85.133933,82.881727,"Interim
+Measures",103.79,1.24,12.0,64.0
+10.0,21.0,Patna,Domestic,Ganga Right,25.622483,85.150517,82.881727,Interim Measures,22.7,0.57,25.0,64.0
+11.0,21.0,Patna,Domestic,Ganga Right,25.6064,85.21785,82.881727,"Interim
+Measures",13.21,0.93,70.0,64.0
+13.0,21.0,Munger,Domestic,Ganga Right,25.394552,86.491729,82.881727,Untapped,2.42,0.063,26.0,64.0
+49.0,21.0,Bhagalpur,Domestic,Ganga Right,25.254781,86.973246,82.881727,Untapped,27.1,1.35,50.0,64.0
+15.0,21.0,Bhagalpur,Domestic,Ganga Right,25.254179,86.973699,82.881727,Untapped,9.47,1.137,120.0,64.0
+16.0,21.0,Bhagalpur,Domestic,Ganga Right,25.269424,87.026834,82.881727,Untapped,6.35,0.19,30.0,64.0
+17.0,21.0,Bhagalpur,Domestic,Ganga Right,25.255191,86.976822,82.881727,Untapped,3.15,0.189,60.0,64.0
+18.0,21.0,Bhagalpur,Domestic,Ganga Right,25.26017,86.988324,82.881727,"Interim
+Measures",5.16,0.222,43.0,64.0
+19.0,21.0,Kahalgaon,Mixed,Ganga Right,25.252239,87.22992,82.881727,Untapped,70.34,0.211,3.0,64.0
+49.0,21.0,Mirzapur,Domestic,Ganga,25.447094,82.50544,82.881727,Untapped,609.48,9.09,8.48,64.0
+49.0,21.0,Drain,Town/ Catchment,Pollution Sources,25.447094,82.50544,82.881727,Discharge Status,6.525,2.71,8.48,64.0
+49.0,1.0,Gopal Pull Nallah,Sahebganj,Domestic,25.447094,25.252239,87.22992,Flow,6.525,1.96,0.427,218.0
+49.0,2.0,Jharna Nallah,Sahebganj,Domestic,25.447094,25.247836,87.642379,-,6.525,2.71,8.48,64.0
+49.0,3.0,Mahajan Toli,Sahibganj,Domestic,25.447094,25.055245,87.836623,Flow,6.525,0.01,0.003,266.0
+49.0,4.0,Kasim Bazar,Sahibganj,Domestic,25.447094,25.056815,87.829289,Flow,6.525,0.101,0.023,232.0
+49.0,5.0,Neel Kothi,Sahibganj,Domestic,25.447094,25.05733,87.828064,Flow,6.525,0.04,0.011,266.0
+49.0,6.0,Ferry Ghat,Sahibganj,Domestic,25.447094,25.055245,87.836623,Flow,6.525,0.782,0.172,220.0
+49.0,21.0,Mirzapur,Domestic,Ganga,25.447094,82.50544,82.881727,Untapped,6.525,2.89,0.63,64.0
+49.0,1.0,Jangipur Drain,Jangipur,Domestic,25.447094,24.464735,88.069006,Flow,6.525,0.11,0.01,70.0
+49.0,2.0,Majher Char Khal,Kalyani,Domestic,25.447094,22.974131,88.409981,Flow,6.525,18.33,0.26,14.0
+49.0,3.0,Halisahar Drain,Halisahar,Domestic,25.447094,22.928131,88.410995,-,6.525,107.96,3.13,29.0
+49.0,4.0,Garifa Drain- South/Ramaghat-Open Pucca Drain,Garifa,Domestic,25.447094,22.906976,88.405391,Flow,6.525,19.5,1.99,102.0
+49.0,5.0,Garifa Drain-North,Garifa,Mixed,25.447094,22.908544,88.406185,Flow,6.525,34.0,2.35,69.0
+49.0,6.0,Thanar Khal,Naihati,Domestic,25.447094,22.89316,88.41222,Flow,6.525,12.53,0.78,62.0
+49.0,7.0,Dhopa Ghat Drain,Hooghly,Domestic,25.447094,22.953283,88.405553,Flow,6.525,3.58,0.12,34.0
+49.0,8.0,Imambara Khal,Hooghly,Domestic,25.447094,22.90892,88.400824,Flow,6.525,26.67,0.56,21.0
+49.0,9.0,BTPS Out fall Drain-I,Hooghly,Domestic,25.447094,22.997221,88.406586,Flow,6.525,29.07,0.09,3.0
+49.0,10.0,ITC Triveni Drain,Hooghly,Mixed,25.447094,23.003944,88.410901,Flow,6.525,12.18,0.06,5.0
+49.0,11.0,Chinsurah-Majir Rasta Drain,Hooghly,Domestic,25.447094,22.52318,88.23314,Flow,6.525,50.56,1.82,36.0
+49.0,12.0,Chinsurah-Chandni Ghat Drain,Chinsurah,Domestic,25.447094,22.912617,88.398112,Flow,6.525,5.65,0.11,20.0
+49.0,13.0,Chandannagar Drain,Chandannagar,Domestic,25.447094,22.856941,88.369966,Flow,6.525,1.6,0.03,21.0
+49.0,14.0,Bhatapara Drain,Bhatapara,Domestic,25.447094,22.871384,88.399027,Flow,6.525,6.67,1.24,186.0
+49.0,15.0,Bhatapara-Open Pucca Drain,Bhatapara,Domestic,25.447094,22.880222,88.41326,Flow,6.525,45.16,3.52,78.0
+49.0,16.0,Baidyabati Drain,Baidyabati,Mixed,25.447094,22.780624,88.329764,Flow,6.525,338.601,4.06,12.0
+49.0,17.0,Debitala Pancha Khal,Ichapur,Domestic,25.447094,22.806031,88.353101,Flow,6.525,35.22,3.1,88.0
+49.0,18.0,DVC Canal,Champdani,Mixed,25.447094,22.806132,88.353207,Flow,6.525,1762.75,54.65,31.0
+49.0,19.0,Serampore/Bhagirathi Drain,Serampore,Domestic,25.447094,22.743743,88.355817,Flow,6.525,11.0,0.53,48.0
+49.0,20.0,Chatra Khal,Serampore,Domestic,25.447094,22.758033,88.341337,Flow,6.525,48.0,2.5,52.0
+49.0,21.0,Barrackpore Khal (SP Bunglalow),Barrackpore,Domestic,25.447094,22.769605,88.340448,Flow,6.525,24.0,3.6,150.0
+49.0,22.0,Gandhighat Drain,Barrackpore,Domestic,25.447094,22.750508,88.364242,Flow,6.525,5.04,0.06,11.0
+49.0,23.0,Dhobi Ghat Drain,Barrackpore,Domestic,25.447094,22.768942,88.345204,Flow,6.525,1.2,0.02,20.0
+49.0,24.0,Titagarh/ Bishallaxmi Ghat Drain,Titagarh,Mixed,25.447094,22.733627,88.363508,Flow,6.525,8.91,0.55,62.0
+49.0,25.0,Hasting Ghat Drain,Rishra,Mixed,25.447094,22.724146,88.35563,Flow,6.525,14.2,2.31,163.0
+49.0,26.0,Bagh Khal,"Rishra &
+Konnagar",Mixed,25.447094,22.71415,88.356602,Flow,6.525,97.5,7.8,80.0
+49.0,21.0,Khardah Municipal Drain,Khardah,Domestic,25.447094,22.72587,88.366067,Flow,6.525,178.1,5.88,33.0
+49.0,28.0,Balughat-Manirampur Pucca Drain,Khardah,Domestic,25.447094,22.772349,88.33602,Flow,6.525,0.9,0.06,70.0
+49.0,29.0,Champdany Ferry Ghat/ Paolghat Drain,Khardah,Mixed,25.447094,22.79976,88.349396,Flow,6.525,2.69,0.22,81.0
+49.0,30.0,Dawnagazi Ghat Drain,Bally,Domestic,25.447094,22.642854,88.352733,Flow,6.525,6.43,0.39,60.0
+49.0,31.0,Balli Khal,Bally,Mixed,25.447094,22.655,88.3475,Flow,6.525,1084.0,5.42,5.0
+49.0,32.0,Jagatnath Ghat Drain-1,Belur,Domestic,25.447094,22.619721,88.360947,Flow,6.525,10.78,0.84,78.0
+49.0,33.0,Kamarhati Drain @ Jute Mill,Baranagar,Mixed,25.447094,22.675308,88.365233,Flow,6.525,13.34,1.39,104.0
+49.0,34.0,PB Ghat Drain,Baranagar,Domestic,25.447094,22.684166,88.366111,Flow,6.525,2.16,0.09,40.0
+49.0,35.0,Baranagar/Kuthighat Khal,Baranagar,Domestic,25.447094,22.636682,88.363629,Flow,6.525,1.5,0.06,40.0
+49.0,36.0,Chitpur Ghat Khal,Chitpur,Domestic,25.447094,22.606978,88.374592,Flow,6.525,368.78,5.16,14.0
+49.0,37.0,Cossipore/ Kashipur Khal,Cossipore,Domestic,25.447094,22.613378,88.368588,Flow,6.525,86.89,4.34,50.0
+49.0,38.0,Muni Khali Khal,Shobhabazar/ Chorial,Domestic,25.447094,22.52567,88.245923,Flow,6.525,25.3,0.81,32.0
+49.0,39.0,Pratapnagar-Rajbari Drain,Howrah,Domestic,25.447094,22.844062,88.378499,Flow,6.525,1.93,0.28,143.0
+49.0,40.0,Telkal Ghat Drain,Howrah,Mixed,25.447094,22.576398,88.340144,Flow,6.525,13.68,1.09,80.0
+49.0,41.0,Ramkrishna Mullickghat Drain,Howrah,Mixed,25.447094,22.3083,88.336972,Flow,6.525,0.16,0.0,24.0
+49.0,42.0,"101, Foreshore Road Drain",Howrah,Mixed,25.447094,22.562088,88.327223,Flow,6.525,9.88,1.03,104.0
+49.0,43.0,Sarasvati Khal,Howrah,Domestic,25.447094,22.562488,88.229726,Flow,6.525,38.32,0.77,20.0
+49.0,44.0,Tolly Nala,Kalighat,Domestic,25.447094,22.550672,88.324542,Flow,6.525,387.8,14.74,38.0
+49.0,45.0,Nimtala Khal,Kalighat,Domestic,25.447094,22.858406,88.242108,Flow,6.525,33.52,1.14,34.0
+49.0,46.0,Dhankheti/ PB Ghat Khal,Khidderpore,Mixed,25.447094,22.547839,88.289185,Flow,6.525,16.6,1.44,87.0
+49.0,47.0,Shibpur Burningghat Drain,Shibpur,Domestic,25.447094,22.56069,88.32582,Flow,6.525,4.01,1.08,270.0
+49.0,48.0,Bagher Khal,Garden Reach,Domestic,25.447094,22.955611,88.423912,Flow,6.525,52.25,0.68,13.0
+49.0,49.0,130 Foreshore Road Drain,Garden Reach,Domestic,25.447094,22.57117,88335156.0,Flow,6.525,19.03,1.43,75.0
+49.0,50.0,Nazerganj Khal,Sankrail,Mixed,25.447094,22.556958,88.276653,Flow,6.525,406.1,8.12,20.0
+49.0,51.0,Singhi More Khal,Sankrail,Domestic,25.447094,22.542507,88.231924,Flow,6.525,4.5,0.03,6.0
+49.0,52.0,N.C. Pal Khal,Sankrail,Domestic,25.447094,22.566043,88.244945,Flow,6.525,18.41,0.2,11.0
+49.0,53.0,Bazarpara-Garighat Drain/ Sharenga Khal,Sankrail/ Sarenga,Mixed,25.447094,22.521185,88.206792,Flow,6.525,789.0,11.05,14.0
+49.0,54.0,Akhra Food Ghat drain,Budge Budge,Domestic,25.447094,22.528699,88.247776,Flow,6.525,304.7,6.09,20.0
+49.0,55.0,Alliance Mill Drain,Jagatddal,Domestic,25.447094,22.858406,88.374592,Flow,6.525,2.82,0.34,120.0
+49.0,56.0,Rosbara Drain,Bandel,Domestic,25.447094,22.918529,88.395952,Flow,6.525,23.88,0.43,18.0
+49.0,21.0,Mirzapur,Domestic,Ganga,25.447094,82.50544,82.881727,Untapped,6.525,6627.45,169.84,64.0
+49.0,1.0,Laksar Drain,Lakshar,Mixed,25.447094,29.629322,78.018041,Flow,6.525,169.17,2.8,16.55
+49.0,2.0,Rawlirao Drain,Haridwar,Domestic,25.447094,29.871303,78.074109,Sampling was not done due to eutrophic condition.,6.525,2.71,8.48,64.0
+49.0,21.0,Mirzapur,Domestic,Ganga,25.447094,82.50544,82.881727,Untapped,6.525,169.17,2.8,64.0
+49.0,1.0,Punsi Drain,Seohara,Mixed,25.447094,29.119835,78.668716,Flow,6.525,26.12,0.08,3.2
+49.0,2.0,Rampur Drain,Rampur,Mixed,25.447094,28.769047,79.024831,Flow,6.525,11.0,1.98,180.0
+49.0,3.0,Moradabad/Karula Drain,Moradabad,Mixed,25.447094,28.772019,78.817265,Flow,6.525,31.96,1.21,38.0
+49.0,4.0,Nawabpura Drain1,Moradabad,Domestic,25.447094,28.847059,78.784073,Flow,6.525,10.37,1.35,130.0
+49.0,5.0,Nawabpura Drain2,Moradabad,Domestic,25.447094,28.844451,78.786384,"Flow was not measureable due to cover by solid waste, sampling was not done.",6.525,2.71,8.48,64.0
+49.0,6.0,Jhabbu Ka Nala,Moradabad,Domestic,25.447094,28.847593,78.783044,Flow,6.525,4.98,0.69,38.0
+49.0,7.0,"Vivekanand
+Hospital Drain-Left",Moradabad,Domestic,25.447094,28.890677,78.74358,Dry,6.525,2.71,8.48,64.0
+49.0,8.0,Vivekanand Hospital Drain- Right,Moradabad,Domestic,25.447094,28.889663,78.745398,Flow,6.525,26.34,1.05,40.0
+49.0,9.0,MIT Drain,Moradabad,Domestic,25.447094,28.872603,78.757709,Flow,6.525,34.59,2.14,62.0
+49.0,10.0,Moksh Dham Drain,Moradabad,Domestic,25.447094,28.881376,78.752528,Flow,6.525,17.15,0.62,36.0
+49.0,11.0,TDI City Drain,Moradabad,Domestic,25.447094,28.875284,78.755696,Flow,6.525,2.26,0.57,253.0
+49.0,12.0,Chakkar Ki Milak/ Mukarampur,Moradabad,Domestic,25.447094,28.860662,78.770246,Flow,6.525,8.29,2.13,257.0
+49.0,13.0,Jigar Colony,Moradabad,Domestic,25.447094,28.854093,78.774123,-,6.525,2.71,8.48,64.0
+49.0,14.0,Katghar Railway Station Drain,Moradabad,Mixed,25.447094,28.825739,78.79789,"Flow was not measureable, due to closed drain.",6.525,2.71,8.48,217.0
+49.0,15.0,Barbalan Drain,Moradabad,Mixed,25.447094,28.833292,78.79573,Flow,6.525,19.93,4.32,57.0
+49.0,16.0,Kudaghar Drain,Moradabad,Domestic,25.447094,28.829022,78.796235,"Flow was not measureable due to covered by solid waste, sampling was not done.",6.525,2.71,8.48,64.0
+49.0,17.0,Jama Masjid Left Drain,Moradabad,Domestic,25.447094,28.834909,78.794614,"Flow was not measureable due to covered by solid waste, sampling was
+not done",6.525,2.71,8.48,64.0
+49.0,18.0,Jama Masjid Right Drain,Moradabad,Domestic,25.447094,28.834427,78.794575,"Flow was not measureable due to covered by solid waste, sampling was
+not done.",6.525,2.71,8.48,64.0
+49.0,19.0,Ghosiyan Drain,Moradabad,Domestic,25.447094,28.833983,78.794774,"Flow was not measureable due to covered by solid waste, sampling was
+not done.",6.525,2.71,8.48,64.0
+49.0,20.0,Lalbagh Drain,Moradabad,Domestic,25.447094,28.841094,78.790088,"Dry & Covered by sand & solid
+waste.",6.525,2.71,8.48,64.0
+49.0,21.0,Daheria/Dateria Drain,Moradabad,Domestic,25.447094,28.83905,78.790768,Flow,6.525,9.72,1.01,104.0
+49.0,22.0,Prabhat Nagar drain,Moradabad,Mixed,25.447094,28.808023,78.805428,Flow,6.525,2.71,0.24,89.0
+49.0,23.0,Devraniya Drain,Bareilly,Mixed,25.447094,28.349593,79.378421,Flow,6.525,175.39,9.4,54.0
+49.0,24.0,Chaubari Drain,Bareilly,Domestic,25.447094,28.294957,79.392575,Flow,6.525,50.88,1.43,28.0
+49.0,25.0,Nakatiya Drain,Bareilly,Mixed,25.447094,28.25049,79.436491,Flow,6.525,65.68,3.32,51.0
+49.0,26.0,Sugar Mill Nalla,"Khatauli, Muzaffarnagar",Mixed,25.447094,29.27827,77.787819,Flow,6.525,36.86,24.55,666.0
+49.0,27.0,Saini Drain,Meerut,Mixed,25.447094,29.03856,77.783765,Flow was not measurable.,6.525,2.71,8.48,411.0
+49.0,28.0,Abu Nallah-1,Meerut,Mixed,25.447094,28.97501,77.760206,Flow,6.525,87.09,9.06,104.0
+49.0,29.0,Abu Nallah-2,Meerut,Mixed,25.447094,28.93876,77.753751,Flow,6.525,207.0,20.7,100.0
+49.0,30.0,Slaughter House/Odean Nallah,Meerut,Mixed,25.447094,28.934286,77.747566,Flow,6.525,265.0,85.33,322.0
+49.0,31.0,Chhoiya Drain,Mawana,Mixed,25.447094,28.712811,77.862755,Flow,6.525,17.28,1.45,84.0
+49.0,32.0,Hapur Drain,Hapur,Mixed,25.447094,28.642807,77.804867,Flow,6.525,34.56,3.91,113.0
+49.0,33.0,Hapur City Drain,Hapur,Domestic,25.447094,28.726122,77.83078,Flow,6.525,11.4,1.49,131.0
+49.0,34.0,Kadarabad Drain,Modinagar,Mixed,25.447094,28.635263,77.804861,Flow,6.525,55.29,6.52,118.0
+49.0,35.0,Gulaothi Drain,Gulaothi,Mixed,25.447094,28.591343,77.802933,Flow,6.525,22.03,3.79,172.0
+49.0,36.0,Maman Road Nalla/Bulandshahar,Bulandshahar,Mixed,25.447094,28.39265,77.863271,Flow,6.525,42.3,5.8,137.0
+49.0,37.0,DM Colony Drain,Bulandshahar,Domestic,25.447094,28.419859,77.851677,Flow,6.525,1.04,0.11,102.0
+49.0,38.0,Aadil Nalla,Bulandshahar,Domestic,25.447094,28.39597,77.86248,"Flow was
+not measurable.",6.525,2.71,8.48,249.0
+49.0,39.0,Chandbhari Road Nala,Bulandshahar,Domestic,25.447094,28.400008,77.864733,Flow,6.525,10.26,7.7,750.0
+49.0,40.0,Cheel Ghat Drain,Bulandshahar,Mixed,25.447094,28.40021,77.867177,Flow,6.525,3.04,0.29,96.0
+49.0,41.0,Nashal Ghat Drain,Bulandshahar,Domestic,25.447094,28.404606,77.866216,Flow,6.525,4.67,1.78,381.0
+49.0,42.0,Kasai Bada/ Adil Nagar,Bulandshahar,Domestic,25.447094,28.407412,77.861982,Flow,6.525,11.51,2.19,190.0
+49.0,43.0,Faisalabad/ Bridge Dhameda,Bulandshahar,Mixed,25.447094,28.408724,77.86373,Flow,6.525,20.74,3.51,169.0
+49.0,44.0,Behind Shanidev Mandir,Bulandshahar,Domestic,25.447094,28.409888,77.860818,Flow,6.525,5.25,0.46,88.0
+49.0,45.0,Devipura,Bulandshahar,Domestic,25.447094,28.412453,77.85848,Flow,6.525,1.15,0.2,172.0
+49.0,46.0,Behind Chamunda Mandir,Bulandshahar,Domestic,25.447094,28.417037,77.853365,Flow,6.525,3.34,0.25,75.0
+49.0,47.0,Neem Nala,Kasganja,Domestic,25.447094,27.807538,78.543141,Dry,6.525,2.71,8.48,64.0
+49.0,48.0,Kasganj Drain,Amarpur,Domestic,25.447094,27.796154,78.652609,Flow,6.525,54.34,3.37,62.0
+49.0,49.0,Patta Nala,Amarpur,Mixed,25.447094,27.07612,79.926321,Flow,6.525,340.6,8.48,24.9
+49.0,50.0,Adanga Nalla,Kannauj,Domestic,25.447094,27.063188,79.943975,Flow,6.525,60.5,1.04,17.2
+49.0,68.0,Tekur Nagar Drain - 3,Mirzapur,Domestic,25.447094,25.11832,82.881727,"Flow was not measurable due to lean flow.
+Sampling was not done.",6.525,2.71,8.48,64.0
+49.0,69.0,Lohandi,Mirzapur/ Lohandi,Mixed,25.447094,25.92037,82.314158,Flow,6.525,4.23,0.27,64.0
+49.0,70.0,Arail Drain,Prayagraj,Domestic,25.447094,25.420556,81.882222,Flow,6.525,1.15,0.03,26.0
+49.0,71.0,Sasurkhaderi Drain,Prayagraj,Domestic,25.447094,25.405035,81.808781,-,6.525,3.11,0.12,36.0
+49.0,72.0,Teliya Bag Drain,Varanasi,Domestic,25.447094,25.321335,83.02786,-,6.525,2.71,8.48,64.0
+49.0,21.0,Mirzapur,Domestic,Ganga,25.447094,82.50544,82.881727,Untapped,6.525,2049.59,242.27,64.0

@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Environmental Assessment Report: Lake Safety Intelligence</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            color: #2c3e50;
+            line-height: 1.6;
+            margin: 0;
+            padding: 40px;
+            background-color: #f8f9fa;
+        }
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background-color: #ffffff;
+            padding: 50px;
+            border-radius: 12px;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.05);
+            border-top: 8px solid #2e7d32;
+        }
+        h1 {
+            color: #1b5e20;
+            text-align: center;
+            margin-top: 0;
+            font-size: 32px;
+            border-bottom: 2px solid #e0e0e0;
+            padding-bottom: 20px;
+        }
+        h2 {
+            color: #2e7d32;
+            border-bottom: 1px solid #e0e0e0;
+            padding-bottom: 8px;
+            margin-top: 35px;
+        }
+        h3 {
+            color: #37474f;
+            margin-top: 20px;
+        }
+        p, li {
+            font-size: 15px;
+            text-align: justify;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+        }
+        th, td {
+            border: 1px solid #cfd8dc;
+            padding: 12px;
+            text-align: left;
+        }
+        th {
+            background-color: #f1f8e9;
+            color: #33691e;
+        }
+        .alert {
+            padding: 15px;
+            border-radius: 6px;
+            margin: 20px 0;
+            font-size: 14px;
+        }
+        .alert-danger {
+            background-color: #ffebee;
+            color: #c62828;
+            border-left: 5px solid #d32f2f;
+        }
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 15px;
+            margin: 20px 0;
+        }
+        .stat-card {
+            background-color: #f9f9f9;
+            border: 1px solid #e0e0e0;
+            padding: 15px;
+            text-align: center;
+            border-radius: 6px;
+        }
+        .stat-card .num {
+            font-size: 24px;
+            font-weight: bold;
+            color: #2e7d32;
+        }
+        .stat-card .label {
+            font-size: 12px;
+            color: #78909c;
+        }
+        .footer {
+            text-align: center;
+            margin-top: 50px;
+            font-size: 12px;
+            color: #b0bec5;
+            border-top: 1px solid #e0e0e0;
+            padding-top: 20px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Lake Safety Environmental Assessment Report</h1>
+        <p style="text-align: center; font-style: italic; color: #546e7a;">
+            Generated dynamically by Environmental Intelligence Platform
+        </p>
+
+        <h2>1. Uploaded Dataset Summary</h2>
+        <p>
+            The platform processed the user-uploaded dataset containing <strong>3</strong> files, constructing an active database for environmental analysis:
+        </p>
+        <ul>
+            <li><strong>dataset1_bloom_population.csv.csv</strong>: 9784 rows, extracted: pH, Temperature, Nitrate, Phosphate, Cyanobacteria_Abundance</li><li><strong>dataset2_water_potability.csv.csv</strong>: 3276 rows, extracted: pH, Chloride, Turbidity, Conductivity, Organic_Carbon, Sulfate</li><li><strong>dataset3_cyanobacteria.csv.csv</strong>: 200 rows, extracted: pH, Nitrate, Phosphate, Dissolved_Oxygen, Chloride, Cyanobacteria_Abundance</li>
+        </ul>
+        <div class="stats-grid">
+            <div class="stat-card">
+                <div class="num">13260</div>
+                <div class="label">Total Records Analysed</div>
+            </div>
+            <div class="stat-card">
+                <div class="num">3</div>
+                <div class="label">Datasets Combined</div>
+            </div>
+            <div class="stat-card">
+                <div class="num">0</div>
+                <div class="label">Duplicates Cleared</div>
+            </div>
+        </div>
+
+        <h2>2. Most Affected Water Bodies & Locations</h2>
+        <p>
+            Based on average predicted hazard indexes, the most critically affected water bodies and monitoring locations are identified below:
+        </p>
+        <table>
+            <thead>
+                <tr>
+                    <th>Type</th>
+                    <th>Name</th>
+                    <th>Bloom Severity Risk</th>
+                    <th>Calculated Average Risk Score</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td><strong>Most Affected Lake</strong></td>
+                    <td>Lake Erie</td>
+                    <td><span style="color: #ff9800; font-weight: bold;">Medium</span></td>
+                    <td><strong>55.0%</strong></td>
+                </tr>
+                <tr>
+                    <td><strong>Most Affected River</strong></td>
+                    <td>River Mississippi</td>
+                    <td><span style="color: #ff9800; font-weight: bold;">Medium</span></td>
+                    <td><strong>55.0%</strong></td>
+                </tr>
+                <tr>
+                    <td><strong>Most Affected Location</strong></td>
+                    <td>Sampling Point Zeta</td>
+                    <td><span style="color: #ff9800; font-weight: bold;">Medium</span></td>
+                    <td><strong>55.0%</strong></td>
+                </tr>
+            </tbody>
+        </table>
+
+        <h2>3. Bloom Prediction Summary</h2>
+        <p>
+            Predicted distribution of cyanobacterial algal bloom severities across all records:
+        </p>
+        <ul>
+            <li><strong>Low Bloom Severity (Clean/Safe)</strong>: 2566 records (19.4%)</li>
+            <li><strong>Medium Bloom Severity (Warning)</strong>: 8769 records (66.1%)</li>
+            <li><strong>High Bloom Severity (Critical Bloom)</strong>: 1925 records (14.5%)</li>
+        </ul>
+
+        <h2>4. Health Risk Summary</h2>
+        <p>
+            Predicted distribution of public health risk levels:
+        </p>
+        <ul>
+            <li><strong>Safe (Recreational & Potable Use)</strong>: 0 records (0.0%)</li>
+            <li><strong>Warning (Caution Advised, Mild Toxins)</strong>: 10624 records (80.1%)</li>
+            <li><strong>Dangerous (Contact Forbidden, High Toxicity)</strong>: 2636 records (19.9%)</li>
+        </ul>
+
+        <div class="alert alert-danger"><strong>CRITICAL RISK WARNING</strong>: A significant proportion (19.9%) of samples indicate Dangerous health risk levels. Direct contact and water consumption from these sources are prohibited.</div>
+
+        <h2>5. Key Findings</h2>
+        <p>
+            Based on statistical variable analysis and machine learning calculations, the primary driver for algal cell proliferation is identified as follow:
+        </p>
+        <ul>
+            <li>Correlation metrics suggest that the cell division density is heavily triggered by environmental indicators.</li>
+            <li>High risk levels are highly grouped with high nutrient loading (Phosphates, Nitrates) and thermal stratification.</li>
+        </ul>
+
+        <h2>6. Environmental Insights</h2>
+        <p>
+            The following location-specific environmental insights were computed from the uploaded data:
+        </p>
+        <ul>
+            <li><strong>Highest Bloom Abundance</strong>: Lake Lake Huron shows the highest bloom concentration, averaging 3239.6 cells/mL of cyanobacteria cells.</li><li><strong>Elevated River Risk</strong>: River River Mississippi has elevated environmental risk with an average water quality hazard score of 55.0%.</li><li><strong>Critically Low Oxygen Location</strong>: Location Station Beta has the lowest dissolved oxygen levels, averaging 9.78 mg/L. Oxygen depletion is high here, threatening local aquatic respiration.</li><li><strong>Highest Predicted Bloom Risk</strong>: Lake Lake Erie exhibits the highest predicted bloom severity, with 15.4% of monitored samples classified as active High Bloom.</li><li><strong>Dominant Eutrophication Driver</strong>: Phosphate is the strongest contributing factor in bloom formation, exhibiting a Pearson correlation coefficient of -0.22 with Cyanobacteria Abundance.</li>
+        </ul>
+
+        <h2>7. Recommendations & Mitigation Strategies</h2>
+        <ul>
+            <li><strong>Nutrient Source Control</strong>: Limit agricultural fertilizer runoff and industrial wastewater discharge.</li>
+            <li><strong>Artificial Aeration</strong>: Install mechanical surface aerators to increase dissolved oxygen levels and disrupt thermal stratification.</li>
+            <li><strong>Biological Control</strong>: In severe cases, apply safe algaecides or utilize zooplankton bioremediation.</li>
+        </ul>
+
+        <div class="footer">
+            <p>End of Environmental Assessment Report.</p>
+        </div>
+    </div>
+</body>
+</html>

@@ -1,0 +1,62 @@
+{
+  "2020_post_monsoon.csv": {
+    "total_rows": 640,
+    "duplicates_removed": 67,
+    "rows_after": 573,
+    "out_path": "deduped\\2020_post_monsoon.csv"
+  },
+  "2021_post_monsoon.csv": {
+    "total_rows": 714,
+    "duplicates_removed": 25,
+    "rows_after": 689,
+    "out_path": "deduped\\2021_post_monsoon.csv"
+  },
+  "2021_pre_monsoon.csv": {
+    "total_rows": 729,
+    "duplicates_removed": 36,
+    "rows_after": 693,
+    "out_path": "deduped\\2021_pre_monsoon.csv"
+  },
+  "2022_post_monsoon.csv": {
+    "total_rows": 812,
+    "duplicates_removed": 159,
+    "rows_after": 653,
+    "out_path": "deduped\\2022_post_monsoon.csv"
+  },
+  "2022_pre_monsoon.csv": {
+    "total_rows": 757,
+    "duplicates_removed": 59,
+    "rows_after": 698,
+    "out_path": "deduped\\2022_pre_monsoon.csv"
+  },
+  "2023_post_monsoon.csv": {
+    "total_rows": 788,
+    "duplicates_removed": 51,
+    "rows_after": 737,
+    "out_path": "deduped\\2023_post_monsoon.csv"
+  },
+  "2023_pre_monsoon.csv": {
+    "total_rows": 867,
+    "duplicates_removed": 263,
+    "rows_after": 604,
+    "out_path": "deduped\\2023_pre_monsoon.csv"
+  },
+  "dataset1_bloom_population.csv.csv": {
+    "total_rows": 9784,
+    "duplicates_removed": 0,
+    "rows_after": 9784,
+    "out_path": "deduped\\dataset1_bloom_population.csv.csv"
+  },
+  "dataset2_water_potability.csv.csv": {
+    "total_rows": 3276,
+    "duplicates_removed": 0,
+    "rows_after": 3276,
+    "out_path": "deduped\\dataset2_water_potability.csv.csv"
+  },
+  "dataset3_cyanobacteria.csv.csv": {
+    "total_rows": 200,
+    "duplicates_removed": 0,
+    "rows_after": 200,
+    "out_path": "deduped\\dataset3_cyanobacteria.csv.csv"
+  }
+}
